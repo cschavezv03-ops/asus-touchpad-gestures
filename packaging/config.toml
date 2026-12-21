@@ -1,0 +1,32 @@
+# Coincidencia parcial sin distinguir mayúsculas. Por defecto busca Touchpad.
+# device_name = "ASCP1201:00 093A:3017 Touchpad"
+
+# Las zonas efectivas están acotadas por las franjas de libinput.
+edge_mm = 8.0
+top_mm = 8.0
+corner_mm = 8.0
+activation_mm = 6.0
+max_steps_per_frame = 3
+
+[volume]
+enabled = true
+invert = false
+step_mm = 5.0
+
+[brightness]
+enabled = true
+invert = false
+step_mm = 5.0
+
+[seek]
+enabled = true
+invert = false
+step_mm = 12.0
+
+[quick_settings]
+enabled = true
+
+[notifications]
+enabled = true
+# Tiempo máximo entre apoyar el primer dedo y levantar el último.
+tap_ms = 250
